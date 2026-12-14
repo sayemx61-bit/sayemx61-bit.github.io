@@ -24,3 +24,18 @@
 .profile-live i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px rgba(100,228,194,.8)}
 @media(max-width:720px){.hero-visual{height:405px;margin-top:25px;transform:none}.profile-frame{width:min(430px,92%)}.chip-top{right:0;top:12px}.chip-bottom{left:0;bottom:11px}}
 @media(max-width:420px){.hero-visual{height:365px;min-height:365px}.profile-frame{width:100%}.profile-caption{min-height:58px;padding:10px 12px}.profile-caption-copy strong{font-size:8px}.profile-caption-copy small,.profile-live{font-size:7px}.chip-top{right:-2px;top:0}.chip-bottom{left:-2px;bottom:0}}
+
+.profile-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #12233a;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
