@@ -156,3 +156,33 @@
   .career-card-footer { align-items: flex-start; flex-direction: column; gap: 5px; }
   .career-card-footer strong { text-align: left; }
 }
+
+/* FINAL PROFILE PHOTO SIZE FIX */
+
+.profile-frame {
+    width: min(360px, 100%) !important;
+    max-width: 360px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.profile-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 720px) {
+    .profile-frame {
+        width: min(360px, 90%) !important;
+    }
+}
