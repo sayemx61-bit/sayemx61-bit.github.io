@@ -3,215 +3,213 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1020">
-  <meta name="description" content="Mohammad Sayem Rahman — cybersecurity learner focused on ethical hacking, Linux, and practical security labs.">
-  <meta property="og:title" content="Mohammad Sayem Rahman | Cybersecurity Portfolio">
-  <meta property="og:description" content="Exploring cybersecurity through practical labs, Linux, and continuous learning.">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Mohammad Sayem Rahman — web development experience and a growing focus on cybersecurity, ethical hacking, Linux, and practical security labs.">
+  <meta property="og:title" content="Mohammad Sayem Rahman | Portfolio">
+  <meta property="og:description" content="Web development experience, cybersecurity learning, and practical projects.">
   <meta property="og:type" content="website">
-  
-  <div class="profile-image-wrap">
-    <img
-        class="profile-image"
-        src="./profile.jpg"
-        alt="Mohammad Sayem Rahman"
-    >
-  </div>
-
-  <title>Mohammad Sayem Rahman | Cybersecurity Portfolio</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:image" content="https://sayemx61-bit.github.io/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Mohammad Sayem Rahman | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-shell">
-    <header class="site-header">
+
+  <header class="site-header">
+    <div class="header-inner container">
       <a class="brand" href="#home" aria-label="Sayem Rahman home">
         <span class="brand-mark">SR<span>.</span></span>
         <span class="brand-name">SAYEM RAHMAN</span>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
       </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
-        <a href="#focus">Focus</a>
-        <a href="#work">Projects</a>
-        <a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="search-trigger" id="searchTrigger" type="button" aria-haspopup="dialog" aria-controls="searchDialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <span>Search</span><kbd>Ctrl K</kbd>
+        </button>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main id="main">
-      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="status-dot"></span> CYBERSECURITY · CONTINUOUS LEARNING</div>
-          <h1 id="hero-title">Curious mind.<br><span class="gradient-text">Security-first</span><br>thinking.</h1>
-          <p class="hero-lead">I’m <strong>Mohammad Sayem Rahman</strong>, an aspiring cybersecurity professional exploring ethical hacking, Linux, and practical security testing.</p>
-          <p class="hero-note">Learning by building, testing, documenting, and improving — always in authorized environments.</p>
+          <p class="eyebrow"><span class="status-dot"></span> WEB DEVELOPMENT · CYBERSECURITY</p>
+          <p class="hero-intro">Hello, I’m</p>
+          <h1 id="hero-title">Mohammad Sayem <span>Rahman.</span></h1>
+          <h2 class="hero-subtitle">Building for the web.<br><span>Learning to secure it.</span></h2>
+          <p class="hero-description">
+            I have professional experience in web development and am growing my skills in cybersecurity, ethical hacking, Linux, and practical security labs.
+          </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-            <a class="button button-ghost" href="https://www.linkedin.com/in/sayembughunder/" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/sayembughunder/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-meta">
-            <span><span class="meta-icon">⌘</span> Kali Linux</span>
-            <span><span class="meta-icon">◎</span> TryHackMe practice</span>
-            <span><span class="meta-icon">⌁</span> Ethical hacking</span>
+          <div class="hero-highlights" aria-label="Professional highlights">
+            <span><b>01</b> Web development</span>
+            <span><b>02</b> Cybersecurity learning</span>
+            <span><b>03</b> Continuous improvement</span>
           </div>
         </div>
-        <div class="hero-visual" aria-label="Mohammad Sayem Rahman profile photo">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="visual-glow"></div>
-          <figure class="profile-frame">
-            <div class="profile-image-wrap">
-              <img class="profile-image" src="assets/sayem-profile.webp" alt="Mohammad Sayem Rahman wearing a blue suit and smiling" width="2048" height="1536" fetchpriority="high">
-            </div>
-            <figcaption class="profile-caption">
-              <span class="profile-caption-copy"><strong>MOHAMMAD SAYEM RAHMAN</strong><small>CYBERSECURITY · ETHICAL HACKING</small></span>
-              <span class="profile-live"><i></i> LEARNING</span>
-            </figcaption>
-          </figure>
-          <div class="floating-chip chip-top"><span>01</span> SECURITY MINDED</div>
-          <div class="floating-chip chip-bottom"><span>02</span> ALWAYS LEARNING</div>
-          <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
-        </div>
-        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-      </section>
 
-      <section class="about section-wrap section-space" id="about" aria-labelledby="about-title">
-        <div class="section-kicker">01 / ABOUT ME</div>
-        <div class="section-heading-row">
-          <h2 class="section-title" id="about-title">Building a foundation<br>in <span class="gradient-text">cybersecurity.</span></h2>
-          <p class="section-intro">A practical learner’s mindset: understand the fundamentals, work through realistic labs, and write down what each lesson teaches.</p>
+        <aside class="hero-visual" aria-label="Profile photo of Mohammad Sayem Rahman">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-card-top"><span><i></i> PROFILE / 001</span><span>AVAILABLE TO CONNECT</span></div>
+            <div class="profile-photo-wrap">
+              <img class="profile-photo" src="./profile.jpg" alt="Mohammad Sayem Rahman wearing a blue suit" width="1365" height="1024" fetchpriority="high">
+            </div>
+            <div class="profile-card-bottom">
+              <div><strong>MOHAMMAD SAYEM RAHMAN</strong><span>WEB DEVELOPMENT · CYBERSECURITY</span></div>
+              <span class="card-index">SR_01</span>
+            </div>
+          </div>
+          <div class="floating-note note-top"><span class="note-symbol">✳</span><span>Curious by nature<br><b>Focused on learning</b></span></div>
+          <div class="floating-note note-bottom"><span class="note-pulse"></span><span>Responsible practice<br><b>Always with permission</b></span></div>
+        </aside>
+      </div>
+      <div class="hero-bottom container"><span>PORTFOLIO / 2026</span><a href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a><span>DHAKA · BANGLADESH</span></div>
+    </section>
+
+    <section class="section content-section" id="about" aria-labelledby="about-title" data-search-title="About me" data-search-keywords="introduction profile professional background web development cybersecurity ethical hacking">
+      <div class="container">
+        <div class="section-label"><span>01</span> / ABOUT ME</div>
+        <div class="section-heading-grid">
+          <h2 class="section-title" id="about-title">A practical mindset.<br><span>Always moving forward.</span></h2>
+          <p class="section-lead">My background combines professional web development experience with a growing interest in cybersecurity and responsible security practice.</p>
         </div>
         <div class="about-grid">
-          <div class="about-text">
-            <p>I’m developing my skills in cybersecurity and ethical hacking through structured learning and hands-on practice. My current environment includes Kali Linux, where I’m strengthening my command-line confidence and exploring security tools in controlled labs.</p>
-            <p>I’m especially interested in how systems, networks, and web applications work — and how to identify weaknesses responsibly so they can be fixed.</p>
-            <div class="principle-line"><span class="principle-symbol">✳</span><span>My principle: <strong>learn responsibly, test with permission, document clearly.</strong></span></div>
+          <div class="about-copy">
+            <p>I worked in web development at <strong>Development Network</strong> from 2016 to 2019. That experience is part of the foundation behind my continued interest in websites, applications, and how technology works.</p>
+            <p>Today, I am developing my knowledge of cybersecurity and ethical hacking through Linux, Kali Linux, networking fundamentals, and guided practice in authorized lab environments such as TryHackMe.</p>
+            <p class="principle"><span>✳</span> My principle: learn responsibly, test with permission, and document clearly.</p>
           </div>
-          <div class="about-aside">
-            <div class="fact-card"><span class="fact-number">01</span><div><h3>Learn</h3><p>Build strong foundations in computing and security.</p></div></div>
-            <div class="fact-card"><span class="fact-number">02</span><div><h3>Practice</h3><p>Apply concepts in legal, intentionally vulnerable lab environments.</p></div></div>
-            <div class="fact-card"><span class="fact-number">03</span><div><h3>Document</h3><p>Turn lessons into clear notes and repeatable workflows.</p></div></div>
+          <div class="about-stats">
+            <div class="stat-card"><span class="stat-number">2016—19</span><span class="stat-caption">WEB DEVELOPMENT<br>PROFESSIONAL EXPERIENCE</span></div>
+            <div class="stat-card"><span class="stat-number">BSc</span><span class="stat-caption">INFORMATION<br>TECHNOLOGY</span></div>
+            <div class="stat-card stat-card-wide"><span class="stat-number">Learn <em>→</em> Practice <em>→</em> Improve</span><span class="stat-caption">MY CONTINUOUS LEARNING APPROACH</span></div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- EDUCATION -->
-      <section class="career-section section-wrap section-space" id="education" aria-labelledby="education-title">
-        <div class="section-kicker">02 / EDUCATION</div>
-        <div class="section-heading-row">
-          <h2 class="section-title" id="education-title">Academic<br><span class="gradient-text">background.</span></h2>
-          <p class="section-intro">My academic qualification and field of study in Information Technology.</p>
+    <section class="section content-section section-alt" id="education" aria-labelledby="education-title" data-search-title="Education" data-search-keywords="BSc bachelor science Daffodil Institute of IT Information Technology 2016 academic qualification degree">
+      <div class="container">
+        <div class="section-label"><span>02</span> / EDUCATION</div>
+        <div class="section-heading-grid">
+          <h2 class="section-title" id="education-title">Academic<br><span>background.</span></h2>
+          <p class="section-lead">My academic qualification and field of study in Information Technology.</p>
         </div>
-
-        <article class="career-card" aria-label="Education: BSc in Information Technology at Daffodil Institute of IT, 2016">
-          <div class="career-card-main">
-            <div class="career-icon" aria-hidden="true">ED</div>
-            <div class="career-card-copy">
-              <div class="career-label">ACADEMIC QUALIFICATION</div>
-              <h3>BSc in Information Technology</h3>
-              <p class="career-organization">Daffodil Institute of IT</p>
-            </div>
-            <div class="career-period"><span>YEAR</span><strong>2016</strong></div>
+        <article class="timeline-card searchable-card" data-search-title="BSc in Information Technology — Daffodil Institute of IT" data-search-keywords="education degree BSc IT 2016">
+          <div class="timeline-icon" aria-hidden="true">ED<span>.</span></div>
+          <div class="timeline-main">
+            <div class="card-overline">ACADEMIC QUALIFICATION <span>2016</span></div>
+            <h3>BSc in Information Technology</h3>
+            <p class="timeline-organization">Daffodil Institute of IT</p>
+            <div class="tag-row"><span>Information Technology</span><span>2016</span></div>
           </div>
-          <div class="career-card-footer">
-            <span>FIELD OF STUDY</span>
-            <strong>Information Technology</strong>
-          </div>
+          <div class="timeline-side"><span class="side-label">FIELD OF STUDY</span><strong>IT</strong></div>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <!-- PROFESSIONAL EXPERIENCE -->
-      <section class="career-section career-section-alt section-space" id="experience" aria-labelledby="experience-title">
-        <div class="section-wrap">
-          <div class="section-kicker">03 / PROFESSIONAL EXPERIENCE</div>
-          <div class="section-heading-row">
-            <h2 class="section-title" id="experience-title">Professional<br><span class="gradient-text">experience.</span></h2>
-            <p class="section-intro">My professional experience at Development Network, with a focus on web development.</p>
+    <section class="section content-section" id="experience" aria-labelledby="experience-title" data-search-title="Professional experience" data-search-keywords="Development Network Web Development work employment 2016 2019 professional experience">
+      <div class="container">
+        <div class="section-label"><span>03</span> / PROFESSIONAL EXPERIENCE</div>
+        <div class="section-heading-grid">
+          <h2 class="section-title" id="experience-title">Professional<br><span>experience.</span></h2>
+          <p class="section-lead">My professional work experience at Development Network, with a focus on web development.</p>
+        </div>
+        <article class="timeline-card searchable-card" data-search-title="Web Development — Development Network" data-search-keywords="experience company employment web development 2016 2017 2018 2019">
+          <div class="timeline-icon" aria-hidden="true">WEB<span>.</span></div>
+          <div class="timeline-main">
+            <div class="card-overline">PROFESSIONAL EXPERIENCE <span>2016 — 2019</span></div>
+            <h3>Web Development</h3>
+            <p class="timeline-organization">Development Network</p>
+            <div class="tag-row"><span>Web Development</span><span>2016–2019</span></div>
           </div>
+          <div class="timeline-side"><span class="side-label">DURATION</span><strong>3 years</strong></div>
+        </article>
+      </div>
+    </section>
 
-          <article class="career-card" aria-label="Professional experience in Web Development at Development Network, 2016 to 2019">
-            <div class="career-card-main">
-              <div class="career-icon" aria-hidden="true">WEB</div>
-              <div class="career-card-copy">
-                <div class="career-label">PROFESSIONAL EXPERIENCE</div>
-                <h3>Web Development</h3>
-                <p class="career-organization">Development Network</p>
-              </div>
-              <div class="career-period"><span>DURATION</span><strong>2016–2019</strong></div>
-            </div>
-            <div class="career-card-footer">
-              <span>AREA OF WORK</span>
-              <strong>Web Development</strong>
-            </div>
-          </article>
+    <section class="section content-section section-alt" id="skills" aria-labelledby="skills-title" data-search-title="Skills and areas of focus" data-search-keywords="skills technical web development html css Linux Kali Linux networking web security ethical hacking">
+      <div class="container">
+        <div class="section-label"><span>04</span> / SKILLS & FOCUS</div>
+        <div class="section-heading-grid">
+          <h2 class="section-title" id="skills-title">Skills I use.<br><span>Knowledge I’m building.</span></h2>
+          <p class="section-lead">A combination of previous web development work and current cybersecurity learning.</p>
         </div>
-      </section>
+        <div class="skill-grid">
+          <article class="skill-card searchable-card" data-search-title="Web Development" data-search-keywords="HTML CSS websites frontend professional work Development Network"><span class="skill-number">SKILL_01</span><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>Professional work experience with a focus on building for the web.</p><div class="tag-row"><span>HTML</span><span>CSS</span></div></article>
+          <article class="skill-card searchable-card" data-search-title="Linux and Kali Linux" data-search-keywords="Kali Linux command line CLI operating system terminal"><span class="skill-number">FOCUS_02</span><div class="skill-icon">⌘</div><h3>Linux & Kali Linux</h3><p>Strengthening command-line skills and exploring a security-focused Linux environment.</p><div class="tag-row"><span>Linux CLI</span><span>Kali Linux</span></div></article>
+          <article class="skill-card searchable-card" data-search-title="Networking basics" data-search-keywords="networking TCP IP DNS HTTP ports network"><span class="skill-number">FOCUS_03</span><div class="skill-icon">⌁</div><h3>Networking Basics</h3><p>Learning how devices communicate and how common network services work.</p><div class="tag-row"><span>TCP/IP</span><span>DNS</span><span>HTTP</span></div></article>
+          <article class="skill-card searchable-card" data-search-title="Web security and ethical hacking" data-search-keywords="cybersecurity web security ethical hacking OWASP authorized labs"><span class="skill-number">FOCUS_04</span><div class="skill-icon">◇</div><h3>Web Security</h3><p>Studying common web risks and responsible testing methods in authorized labs.</p><div class="tag-row"><span>Web labs</span><span>Security fundamentals</span></div></article>
+        </div>
+        <p class="disclaimer">Cybersecurity items describe my current learning focus, not professional security certifications or employment.</p>
+      </div>
+    </section>
 
-      <section class="focus-section section-space" id="focus" aria-labelledby="focus-title">
-        <div class="section-wrap">
-          <div class="section-kicker">04 / CURRENT FOCUS</div>
-          <div class="section-heading-row">
-            <h2 class="section-title" id="focus-title">What I’m <span class="gradient-text">working on.</span></h2>
-            <p class="section-intro">Core areas I’m studying and practicing. This list reflects my current learning focus, not professional certifications.</p>
+    <section class="section content-section" id="projects" aria-labelledby="projects-title" data-search-title="Projects and labs" data-search-keywords="projects Kali Linux TryHackMe home lab security notes practice">
+      <div class="container">
+        <div class="section-label"><span>05</span> / PROJECTS & LABS</div>
+        <div class="section-heading-grid">
+          <h2 class="section-title" id="projects-title">Learn by doing.<br><span>Document the journey.</span></h2>
+          <p class="section-lead">A growing record of practical learning. I’ll add detailed write-ups and repositories as projects are completed and documented.</p>
+        </div>
+        <div class="project-list">
+          <article class="project-card searchable-card" data-search-title="Kali Linux Home Lab" data-search-keywords="Linux Kali terminal practice environment lab"><span class="project-index">01</span><div class="project-content"><div class="card-overline">PRACTICE ENVIRONMENT · IN PROGRESS</div><h3>Kali Linux Home Lab</h3><p>Building confidence with Linux commands and learning how security tools fit into a controlled testing workflow.</p><div class="tag-row"><span>Linux</span><span>Kali Linux</span><span>CLI</span></div></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+          <article class="project-card searchable-card" data-search-title="TryHackMe Learning" data-search-keywords="TryHackMe cybersecurity guided rooms labs exercises"><span class="project-index">02</span><div class="project-content"><div class="card-overline">GUIDED SECURITY TRAINING · IN PROGRESS</div><h3>TryHackMe Practice</h3><p>Practicing cybersecurity fundamentals through guided rooms and beginner-friendly exercises in authorized lab environments.</p><div class="tag-row"><span>Hands-on labs</span><span>Learning notes</span></div></div><a class="project-arrow" href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit TryHackMe">↗</a></article>
+          <article class="project-card searchable-card" data-search-title="Security Notes and Write-ups" data-search-keywords="documentation writeups notes knowledge base cybersecurity learning"><span class="project-index">03</span><div class="project-content"><div class="card-overline">PERSONAL KNOWLEDGE BASE · PLANNED</div><h3>Security Notes & Write-ups</h3><p>A planned collection of concise notes covering commands, concepts, lab methodology, findings, and lessons learned.</p><div class="tag-row"><span>Documentation</span><span>Learning journal</span></div></div><span class="project-arrow" aria-hidden="true">↗</span></article>
+        </div>
+        <p class="disclaimer">All practical security work is intended for systems I own or have explicit permission to test.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title" data-search-title="Contact and social links" data-search-keywords="contact LinkedIn GitHub connect message">
+      <div class="container contact-inner">
+        <div class="section-label"><span>06</span> / GET IN TOUCH</div>
+        <div class="contact-layout">
+          <div><h2 class="section-title" id="contact-title">Let’s connect<br><span>and learn.</span></h2><p class="section-lead">I’m open to connecting with web development and cybersecurity learners, professionals, and people who value responsible technology.</p></div>
+          <div class="contact-links">
+            <a class="contact-link" href="https://www.linkedin.com/in/sayembughunder/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Connect with me</strong><b aria-hidden="true">↗</b></a>
+            <a class="contact-link" href="https://github.com/sayemx61-bit" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>View my repositories</strong><b aria-hidden="true">↗</b></a>
           </div>
-          <div class="focus-grid">
-            <article class="focus-card"><div class="card-icon">⌘</div><div class="card-index">FOCUS_01</div><h3>Linux & Kali Linux</h3><p>Command-line workflows, file permissions, processes, and familiarity with a security-focused Linux environment.</p><div class="tag-row"><span>Linux CLI</span><span>Kali Linux</span></div></article>
-            <article class="focus-card"><div class="card-icon">⌁</div><div class="card-index">FOCUS_02</div><h3>Networking Basics</h3><p>Learning how devices communicate, including IP addressing, ports, DNS, HTTP, and common network concepts.</p><div class="tag-row"><span>TCP/IP</span><span>DNS</span><span>HTTP</span></div></article>
-            <article class="focus-card"><div class="card-icon">⌕</div><div class="card-index">FOCUS_03</div><h3>Web Security</h3><p>Understanding common web vulnerabilities and practicing how to recognize them in intentionally vulnerable labs.</p><div class="tag-row"><span>OWASP concepts</span><span>Web labs</span></div></article>
-            <article class="focus-card"><div class="card-icon">◇</div><div class="card-index">FOCUS_04</div><h3>Ethical Hacking</h3><p>Exploring the responsible security-testing process: reconnaissance, enumeration, analysis, and clear reporting.</p><div class="tag-row"><span>Methodology</span><span>Responsible testing</span></div></article>
-          </div>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-      <section class="work section-wrap section-space" id="work" aria-labelledby="work-title">
-        <div class="section-kicker">05 / HANDS-ON LEARNING</div>
-        <div class="section-heading-row">
-          <h2 class="section-title" id="work-title">Labs, notes &<br><span class="gradient-text">practice.</span></h2>
-          <p class="section-intro">A growing record of hands-on learning. I’ll add detailed write-ups and repositories here as each project is completed and documented.</p>
-        </div>
-        <div class="work-list">
-          <article class="work-item">
-            <div class="work-number">01</div>
-            <div class="work-content"><div class="work-label">PRACTICE ENVIRONMENT · IN PROGRESS</div><h3>Kali Linux Home Lab</h3><p>Building confidence with Linux commands and learning how security tools fit into a controlled testing workflow.</p><div class="work-tags"><span>Linux</span><span>Kali Linux</span><span>CLI</span></div></div>
-            <div class="work-arrow" aria-hidden="true">↗</div>
-          </article>
-          <article class="work-item">
-            <div class="work-number">02</div>
-            <div class="work-content"><div class="work-label">GUIDED SECURITY TRAINING · IN PROGRESS</div><h3>TryHackMe Learning Path</h3><p>Practicing cybersecurity fundamentals through guided rooms and beginner-friendly exercises in authorized lab environments.</p><div class="work-tags"><span>Hands-on labs</span><span>Enumeration</span><span>Learning notes</span></div></div>
-            <div class="work-arrow" aria-hidden="true">↗</div>
-          </article>
-          <article class="work-item">
-            <div class="work-number">03</div>
-            <div class="work-content"><div class="work-label">PERSONAL KNOWLEDGE BASE · PLANNED</div><h3>Security Notes & Write-ups</h3><p>A planned collection of concise notes covering commands, concepts, lab methodology, findings, and lessons learned.</p><div class="work-tags"><span>Documentation</span><span>Learning journal</span><span>GitHub</span></div></div>
-            <div class="work-arrow" aria-hidden="true">↗</div>
-          </article>
-        </div>
-        <p class="work-disclaimer">All practical security work is intended for systems I own or have explicit permission to test.</p>
-      </section>
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">SR<span>.</span></span><span class="brand-name">MOHAMMAD SAYEM RAHMAN</span></a><span>WEB DEVELOPMENT · CYBERSECURITY · LEARNING</span><a href="#home">BACK TO TOP ↑</a><span>© <span id="currentYear">2026</span> SAYEM RAHMAN</span></div>
+  </footer>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="contact-inner section-wrap">
-          <div class="section-kicker">06 / GET IN TOUCH</div>
-          <div class="contact-content">
-            <div><h2 class="section-title" id="contact-title">Let’s connect<br><span class="gradient-text">and learn.</span></h2><p class="contact-copy">I’m open to connecting with cybersecurity learners, professionals, and people who value responsible technology.</p></div>
-            <div class="contact-links" id="contact-links">
-              <a class="contact-link" href="https://www.linkedin.com/in/sayembughunder/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>Connect with me ↗</span></a>
-            </div>
-          </div>
-          <div class="contact-bottom"><span>MOHAMMAD SAYEM RAHMAN</span><span>CYBERSECURITY · ETHICAL HACKING · LEARNING</span></div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer"><div class="section-wrap"><span>© <span id="year"></span> Mohammad Sayem Rahman</span><span>Designed & built for GitHub Pages</span><a href="#home">Back to top ↑</a></div></footer>
-  </div>
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchHeading">
+    <div class="search-panel">
+      <div class="search-panel-head"><div><span class="section-label">QUICK FIND</span><h2 id="searchHeading">Search this portfolio</h2></div><button class="search-close" id="searchClose" type="button" aria-label="Close search">×</button></div>
+      <label class="search-input-wrap" for="siteSearchInput"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="siteSearchInput" type="search" placeholder="Try “Education”, “Kali Linux”, “Web Development”…" autocomplete="off"><kbd>ESC</kbd></label>
+      <p class="search-hint" id="searchHint">Search names, education, experience, skills, projects, and contact links.</p>
+      <div class="search-results" id="searchResults" aria-live="polite"><p class="search-empty">Start typing to find something on this website.</p></div>
+      <div class="search-footer"><span>SEARCH THE PORTFOLIO</span><span>↑ ↓ TO BROWSE · ENTER TO OPEN</span></div>
+    </div>
+  </dialog>
 </body>
 </html>
